@@ -1,0 +1,246 @@
+const wildlife = [
+  {
+    id: 1,
+    name: "Royal Bengal Tiger",
+    scientificName: "Panthera tigris tigris",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1615963244664-5b845b2025ee?w=800",
+    description:
+      "The undisputed monarch of Jim Corbett National Park, the Royal Bengal Tiger is the very reason this reserve was established in 1936 as India's first national park. Corbett is home to an estimated 250+ tigers spread across its core and buffer zones, with Dhikala and Bijrani offering the highest density. These apex predators are most often spotted in the chaur grasslands at dawn or dusk, stalking herds of chital and sambar with a patience that can last hours before a single explosive charge.",
+    zones: ["Bijrani", "Dhikala", "Jhirna", "Durga Devi", "Dhela"],
+    conservationStatus: "Endangered",
+  },
+  {
+    id: 2,
+    name: "Asian Elephant",
+    scientificName: "Elephas maximus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=800",
+    description:
+      "Jim Corbett National Park supports one of the healthiest populations of Asian Elephants in northern India, with herds ranging from a dozen to over fifty individuals regularly seen crossing the Ramganga floodplain and moving through sal corridors. These intelligent, social animals are a cornerstone of the Corbett ecosystem, shaping the forest by toppling trees, creating clearings, and dispersing seeds across vast distances. The Dhikala and Jhirna zones are particularly reliable for elephant sightings, especially near rivers and seasonal water bodies during the dry months.",
+    zones: ["Dhikala", "Jhirna", "Bijrani", "Sitabani", "Dhela"],
+    conservationStatus: "Endangered",
+  },
+  {
+    id: 3,
+    name: "Leopard",
+    scientificName: "Panthera pardus fusca",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=800",
+    description:
+      "The leopard is Corbett's most elusive large predator, a master of camouflage that inhabits the rocky outcrops, ridgelines, and dense forest edges where tigers are less dominant. Although far more numerous than most visitors realise, leopards are notoriously difficult to spot due to their nocturnal habits and preference for rugged, wooded terrain. The Sitabani buffer zone and the hilly reaches of Durga Devi offer perhaps the best chances, particularly at dawn when leopards return from nocturnal hunts to rest on elevated rocky perches.",
+    zones: ["Sitabani", "Durga Devi", "Bijrani", "Jhirna", "Dhela"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 4,
+    name: "Himalayan Black Bear",
+    scientificName: "Ursus thibetanus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=800",
+    description:
+      "The Himalayan Black Bear, distinguished by its glossy black coat and prominent white chest crescent, inhabits the higher-altitude forests of Corbett's northern zones, particularly the dense oak and sal woodlands of Durga Devi. These powerful omnivores are most active during spring and autumn, feeding on wild fruits, insects, and honey before retreating to higher elevations or rock caves during the coldest weeks of winter. Sightings are uncommon but deeply rewarding — look for claw marks on tree trunks and overturned logs along forest trails as telltale signs of their presence.",
+    zones: ["Durga Devi", "Dhikala"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 5,
+    name: "Sloth Bear",
+    scientificName: "Melursus ursinus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1589656966895-2f33e7653819?w=800",
+    description:
+      "The Sloth Bear is one of Corbett's most charismatic and frequently encountered mammals, easily recognised by its shaggy black coat, long curved claws, and distinctive white snout markings. These powerful insectivores specialise in tearing open termite mounds with explosive force, vacuuming up the contents with their uniquely adapted lips — a feeding sound audible from several metres away in the quiet forest. Jhirna zone is the premier location for sloth bear sightings, where the rocky, scrubby terrain provides ideal habitat and the bears are often seen foraging openly in the late afternoon.",
+    zones: ["Jhirna", "Bijrani", "Sitabani", "Dhela"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 6,
+    name: "Indian Wild Boar",
+    scientificName: "Sus scrofa cristatus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1605092676920-8ac5ae40c7c8?w=800",
+    description:
+      "The Indian Wild Boar is a common but ecologically vital presence throughout Jim Corbett, serving as one of the primary prey species for tigers and leopards. These stocky, bristle-coated omnivores travel in sounders of up to twenty individuals, rooting through the forest floor for tubers, fallen fruit, and invertebrates, and in doing so aerating the soil and promoting seed germination. Their alarm calls — sharp, explosive snorts — are often the first indication that a large predator is moving nearby, making them invaluable sentinels for alert safari-goers.",
+    zones: ["Bijrani", "Jhirna", "Dhikala", "Sitabani", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 7,
+    name: "Sambar Deer",
+    scientificName: "Rusa unicolor",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?w=800",
+    description:
+      "The Sambar is the largest deer species in Corbett and the tiger's most important prey animal, a relationship so fundamental that tiger density in a given area closely correlates with sambar abundance. These majestic, dark-coated deer favour dense forests and the edges of water bodies, where stags with their impressive three-tined antlers can often be seen standing knee-deep in marshes, feeding on aquatic vegetation. Their loud, resonant alarm call — a deep, bell-like bark — echoing through the forest at dusk is one of the most evocative sounds in Corbett and almost always signals the presence of a predator.",
+    zones: ["Bijrani", "Dhikala", "Jhirna", "Durga Devi", "Sitabani", "Dhela"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 8,
+    name: "Chital (Spotted Deer)",
+    scientificName: "Axis axis",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1551316679-9c6ae9dec224?w=800",
+    description:
+      "The Chital, or Spotted Deer, is the most abundant and arguably the most beautiful deer species in Jim Corbett, its golden coat dappled with white spots creating a striking camouflage against the sun-dappled forest floor. Herds of fifty or more are a common sight across the grasslands and sal forest edges of Bijrani and Dhikala, where they maintain a symbiotic relationship with langur monkeys — feeding on fruits dropped from the canopy while relying on the primates' superior vantage point for predator warnings. As the single most important prey species by volume for Corbett's tigers, every chital herd is a potential stage for one of nature's most dramatic encounters.",
+    zones: ["Bijrani", "Dhikala", "Jhirna", "Sitabani", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 9,
+    name: "Hog Deer",
+    scientificName: "Axis porcinus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1484406566174-9da000fda645?w=800",
+    description:
+      "The Hog Deer is a compact, low-slung deer named for its pig-like running posture — head down, body low — as it crashes through the tall grasslands of Corbett's river floodplains rather than leaping like other deer species. Once widespread, the hog deer has become increasingly rare across its range, making Jim Corbett's Dhikala grasslands and Ramganga floodplain one of the most important refuges for this species in northern India. They are solitary or found in small groups, preferring the dense cover of tall elephant grass where they are often flushed out by passing elephants or approaching vehicles.",
+    zones: ["Dhikala", "Bijrani", "Dhela"],
+    conservationStatus: "Endangered",
+  },
+  {
+    id: 10,
+    name: "Barking Deer (Indian Muntjac)",
+    scientificName: "Muntiacus muntjak",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1485201543483-f06c8d2a8fb4?w=800",
+    description:
+      "The Barking Deer, or Indian Muntjac, is a small, solitary, and secretive deer whose sharp, dog-like alarm bark is heard far more often than the animal itself is seen in the dense forests of Corbett. Preferring thick undergrowth and hilly, wooded terrain, this diminutive deer is most commonly encountered in the Durga Devi zone, where the steep river valleys and dense broadleaf canopy provide ideal habitat. Despite their small size, barking deer are remarkably tough — males sport short, sharp antlers and elongated canine tusks used in territorial disputes, and their alarm calls are considered one of the most reliable indicators of a lurking leopard or tiger.",
+    zones: ["Durga Devi", "Bijrani", "Jhirna", "Sitabani"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 11,
+    name: "Nilgai (Blue Bull)",
+    scientificName: "Boselaphus tragocamelus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1504173010664-32509aeebb62?w=800",
+    description:
+      "The Nilgai, or Blue Bull, is Asia's largest antelope and a common sight along the southern and peripheral zones of Jim Corbett, particularly in Jhirna, Sitabani, and Dhela where the forest transitions into scrubland and agricultural fringes. Adult males develop a distinctive bluish-grey coat and a tuft of stiff hair on the throat, while females and young remain tawny brown, and groups of five to fifteen individuals are typically seen grazing in open clearings during the cooler hours. Though not a primary prey species for tigers due to their size and habitat preference for edges, nilgai play an important role in the buffer-zone ecosystem and their tolerance of semi-disturbed habitats makes them one of the easier large mammals to observe.",
+    zones: ["Jhirna", "Sitabani", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 12,
+    name: "Gharial",
+    scientificName: "Gavialis gangeticus",
+    category: "reptile",
+    image: "https://images.unsplash.com/photo-1585095595205-e68428a9e205?w=800",
+    description:
+      "The Gharial is one of the most critically endangered reptiles on Earth, and the Ramganga River flowing through Jim Corbett's Dhikala zone represents one of its last remaining wild strongholds in India. Instantly recognisable by its impossibly slender, elongated snout lined with over a hundred interlocking teeth — perfectly evolved for catching fish — the gharial can grow to over five metres in length and is often seen basking on the Ramganga's sandbars in groups. Corbett's conservation programme, including protection of nesting banks and river habitat, has been instrumental in preventing the gharial's extinction, and sighting one of these prehistoric-looking reptiles gliding through the green waters of the Ramganga is among the park's most extraordinary experiences.",
+    zones: ["Dhikala"],
+    conservationStatus: "Critically Endangered",
+  },
+  {
+    id: 13,
+    name: "Mugger Crocodile",
+    scientificName: "Crocodylus palustris",
+    category: "reptile",
+    image: "https://images.unsplash.com/photo-1578950435899-d1c1bf932ab2?w=800",
+    description:
+      "The Mugger Crocodile, also known as the Marsh Crocodile, is the broader-snouted and more robust of the two crocodilian species found in Jim Corbett, inhabiting the Ramganga reservoir, marshes, and slow-moving streams throughout the park. Unlike the fish-specialist gharial, muggers are generalist predators capable of taking birds, mammals, and turtles, and large individuals exceeding four metres have been documented in the Dhikala zone. They are most easily observed basking with jaws agape on the muddy banks of the Ramganga, particularly during the winter months when they emerge to thermoregulate in the morning sun.",
+    zones: ["Dhikala", "Bijrani"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 14,
+    name: "Indian Python",
+    scientificName: "Python molurus",
+    category: "reptile",
+    image: "https://images.unsplash.com/photo-1531386151447-fd76ad50012f?w=800",
+    description:
+      "The Indian Rock Python is the largest snake in Jim Corbett National Park, with adults regularly exceeding four metres and exceptional specimens approaching six metres in length. These powerful constrictors are found throughout the park but are most reliably encountered in the Sitabani buffer zone and the warmer, rocky areas of Jhirna, where they drape themselves over tree branches to bask or coil in rocky crevices to ambush passing deer and monkeys. Despite their formidable size, Indian pythons are docile, non-venomous, and increasingly rare due to habitat loss, making a sighting in Corbett's protected forests a genuine privilege.",
+    zones: ["Sitabani", "Jhirna", "Bijrani", "Dhela"],
+    conservationStatus: "Near Threatened",
+  },
+  {
+    id: 15,
+    name: "King Cobra",
+    scientificName: "Ophiophagus hannah",
+    category: "reptile",
+    image: "https://images.unsplash.com/photo-1531386151447-fd76ad50012f?w=800",
+    description:
+      "The King Cobra is the world's longest venomous snake and an apex reptilian predator that feeds almost exclusively on other snakes, including kraits, rat snakes, and even other cobras. In Jim Corbett, king cobras inhabit the dense, moist forests of the Durga Devi and Dhela zones, where the abundant undergrowth and proximity to water support a healthy snake community upon which they prey. Encounters are exceedingly rare due to their shy, forest-dwelling nature, but the king cobra's sheer size — adults can exceed five metres — and its ability to rear up to eye level while spreading a narrow hood make any sighting an unforgettable, adrenaline-charged moment.",
+    zones: ["Durga Devi", "Dhela", "Jhirna"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 16,
+    name: "Monitor Lizard",
+    scientificName: "Varanus bengalensis",
+    category: "reptile",
+    image: "https://images.unsplash.com/photo-1578950435899-d1c1bf932ab2?w=800",
+    description:
+      "The Bengal Monitor Lizard is the most commonly encountered reptile in Jim Corbett, a large, powerful lizard that can exceed 1.5 metres in length and is often seen lumbering across forest tracks or basking on sun-warmed rocks and fallen logs. These intelligent, opportunistic predators feed on insects, eggs, small mammals, and carrion, and their habit of raiding crocodile nests along the Ramganga makes them an important ecological player in the riverine ecosystem. Monitor lizards are found across all zones but are particularly visible in Sitabani and Jhirna, where open rocky terrain and sunny clearings provide ideal thermoregulation sites.",
+    zones: ["Sitabani", "Jhirna", "Bijrani", "Dhikala", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 17,
+    name: "Smooth-coated Otter",
+    scientificName: "Lutrogale perspicillata",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800",
+    description:
+      "The Smooth-coated Otter is one of Corbett's most playful and charismatic residents, found in family groups of up to eleven individuals along the Ramganga River and its tributaries in the Dhikala zone. These highly social, semi-aquatic mammals are superb swimmers and cooperative hunters, working together to herd fish into shallow waters before diving in unison — a spectacle that delights visitors fortunate enough to witness it from the Dhikala riverbank. Their presence is an important indicator of river health, and Corbett's clean, fish-rich waters support one of the most stable otter populations in the Indian subcontinent.",
+    zones: ["Dhikala"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 18,
+    name: "Jungle Cat",
+    scientificName: "Felis chaus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1615497001839-b0a0eac3274c?w=800",
+    description:
+      "The Jungle Cat is a medium-sized wild felid that thrives in the grasslands, reed beds, and forest edges of Jim Corbett, where its tawny, unmarked coat provides excellent camouflage against dried vegetation. Though often overlooked in favour of the park's larger cats, the jungle cat is a skilled and adaptable predator of rodents, hares, birds, and frogs, and it is one of the few wild cats comfortable in both dense forest and open agricultural margins. Sightings are most frequent in the Bijrani and Sitabani zones during early morning drives, when these crepuscular hunters are still active before retreating to the dense undergrowth for the day.",
+    zones: ["Bijrani", "Sitabani", "Dhela", "Jhirna"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 19,
+    name: "Fishing Cat",
+    scientificName: "Prionailurus viverrinus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1615497001839-b0a0eac3274c?w=800",
+    description:
+      "The Fishing Cat is one of the rarest and most remarkable felids in Jim Corbett, a stocky, powerful cat uniquely adapted to a semi-aquatic lifestyle — complete with partially webbed feet and a waterproof double-layered coat that allows it to dive headfirst into streams and marshes to catch fish. In Corbett, fishing cats are associated with the marshy grasslands and wetland fringes of the Dhela and Dhikala zones, though their nocturnal and secretive habits make confirmed sightings extremely rare. Camera trap studies in the park have confirmed a small but breeding population, and every verified sighting is considered a significant wildlife event that adds to the scientific understanding of this elusive species.",
+    zones: ["Dhela", "Dhikala"],
+    conservationStatus: "Vulnerable",
+  },
+  {
+    id: 20,
+    name: "Yellow-throated Marten",
+    scientificName: "Martes flavigula",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800",
+    description:
+      "The Yellow-throated Marten is the most colourful and acrobatic member of the weasel family found in Corbett, sporting a striking combination of dark chocolate-brown fur, a brilliant golden-yellow throat and chest, and a long bushy tail that aids balance as it leaps through the forest canopy. These bold, curious predators are most at home in the montane forests of the Durga Devi zone, where pairs or small family groups hunt cooperatively for birds, squirrels, eggs, and even young deer with a fearlessness disproportionate to their modest size. Watching a pair of yellow-throated martens bounding along tree branches and down cliff faces with fluid, almost liquid grace is one of Durga Devi's most delightful and unexpected wildlife encounters.",
+    zones: ["Durga Devi"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 21,
+    name: "Hanuman Langur",
+    scientificName: "Semnopithecus entellus",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=800",
+    description:
+      "The Hanuman Langur is arguably the most visible and ecologically influential primate in Jim Corbett, found in large troops of twenty to forty individuals in every zone of the park. These silver-grey, black-faced monkeys are primarily leaf-eaters but also consume fruits, flowers, and bark, and their habit of dropping half-eaten fruits from the canopy attracts chital deer that gather below — creating a mutually beneficial association that is one of the most observed inter-species relationships in Indian wildlife. Langurs are also among the forest's most vigilant sentinels: their explosive alarm calls and dramatic leaps to higher branches when a predator approaches are often the first warning that a tiger or leopard is on the move.",
+    zones: ["Bijrani", "Dhikala", "Jhirna", "Durga Devi", "Sitabani", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+  {
+    id: 22,
+    name: "Rhesus Macaque",
+    scientificName: "Macaca mulatta",
+    category: "mammal",
+    image: "https://images.unsplash.com/photo-1463852247062-1bbca38f7805?w=800",
+    description:
+      "The Rhesus Macaque is the smaller, more terrestrial, and notably more mischievous of the two primate species found in Jim Corbett, easily distinguished from the langur by its pinkish-red face, shorter tail, and stocky build. Troops are most commonly seen near the park's entry gates, forest rest houses, and along roadsides in the Jhirna and Sitabani zones, where their boldness around humans — a trait honed over millennia of coexistence — can be both entertaining and exasperating. Despite their familiarity, rhesus macaques play an important ecological role as seed dispersers and forest-floor foragers, and their complex social hierarchies and expressive facial communication make them a fascinating subject for observation.",
+    zones: ["Jhirna", "Sitabani", "Bijrani", "Dhela"],
+    conservationStatus: "Least Concern",
+  },
+];
+
+export default wildlife;

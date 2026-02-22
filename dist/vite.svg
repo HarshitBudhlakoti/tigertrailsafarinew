@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#1a3c2a"/>
+  <text x="50" y="62" font-family="serif" font-size="40" font-weight="bold" fill="#f0a04b" text-anchor="middle">TT</text>
+  <path d="M30 78 Q50 88 70 78" stroke="#4a8f66" stroke-width="2" fill="none"/>
+</svg>
