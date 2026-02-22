@@ -36,7 +36,7 @@ export default function CTABanner({
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           {showWhatsApp && (
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/917983084510"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold rounded-full transition-colors duration-200 shadow-lg hover:shadow-xl w-full sm:w-auto justify-center"
@@ -47,7 +47,7 @@ export default function CTABanner({
           )}
           {showPhone && (
             <a
-              href="tel:+919999999999"
+              href="tel:+917983084510"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-amber-600 hover:bg-amber-700 text-white font-semibold rounded-full transition-colors duration-200 shadow-lg hover:shadow-xl w-full sm:w-auto justify-center"
             >
               <Phone className="w-5 h-5" />

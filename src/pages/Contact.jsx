@@ -136,10 +136,10 @@ export default function Contact() {
                   <div>
                     <p className="text-sm text-earth-500">Call Us</p>
                     <a
-                      href="tel:+919999999999"
+                      href="tel:+917983084510"
                       className="text-lg font-semibold text-forest-900 hover:text-forest-700 transition-colors duration-200"
                     >
-                      +91-9999999999
+                      +91-7983084510
                     </a>
                     <p className="text-sm text-earth-500 mt-1">
                       Available 7 AM — 10 PM daily
@@ -158,18 +158,18 @@ export default function Contact() {
                   <div className="flex-1">
                     <p className="text-sm text-earth-500">WhatsApp Us</p>
                     <a
-                      href="https://wa.me/919999999999"
+                      href="https://wa.me/917983084510"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-lg font-semibold text-forest-900 hover:text-forest-700 transition-colors duration-200"
                     >
-                      +91-9999999999
+                      +91-7983084510
                     </a>
                     <p className="text-sm text-earth-500 mt-1">
                       Instant replies, send us your travel details!
                     </p>
                     <a
-                      href="https://wa.me/919999999999"
+                      href="https://wa.me/917983084510"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 mt-3 px-5 py-2.5 text-white text-sm font-semibold rounded-lg transition-colors duration-200 shadow-sm hover:shadow-md"
@@ -194,10 +194,10 @@ export default function Contact() {
                   <div>
                     <p className="text-sm text-earth-500">Email Us</p>
                     <a
-                      href="mailto:info@tigertrailsafari.com"
+                      href="mailto:isharshitlug@gmail.com"
                       className="text-lg font-semibold text-forest-900 hover:text-forest-700 transition-colors duration-200 break-all"
                     >
-                      info@tigertrailsafari.com
+                      isharshitlug@gmail.com
                     </a>
                     <p className="text-sm text-earth-500 mt-1">
                       We respond within 4 hours
@@ -370,7 +370,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="https://wa.me/919999999999"
+                href="https://wa.me/917983084510"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3.5 text-white font-semibold rounded-full transition-colors duration-200 shadow-md hover:shadow-lg"
@@ -382,7 +382,7 @@ export default function Contact() {
                 WhatsApp Us
               </a>
               <a
-                href="tel:+919999999999"
+                href="tel:+917983084510"
                 className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber-600 hover:bg-amber-700 text-white font-semibold rounded-full transition-colors duration-200 shadow-md hover:shadow-lg"
               >
                 <Phone className="w-5 h-5" />

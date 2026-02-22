@@ -75,12 +75,24 @@ export default function HeroSection({
           {/* CTA Button */}
           {ctaText && ctaLink && (
             <motion.div variants={itemVariants}>
-              <Link
-                to={ctaLink}
-                className="inline-flex items-center px-8 py-3.5 sm:px-10 sm:py-4 bg-amber-600 hover:bg-amber-700 text-white text-base sm:text-lg font-semibold rounded-full transition-colors duration-200 shadow-lg hover:shadow-xl"
-              >
-                {ctaText}
-              </Link>
+              {ctaLink.startsWith('#') ? (
+                <button
+                  onClick={() => {
+                    const el = document.getElementById(ctaLink.slice(1))
+                    if (el) el.scrollIntoView({ behavior: 'smooth' })
+                  }}
+                  className="inline-flex items-center px-8 py-3.5 sm:px-10 sm:py-4 bg-amber-600 hover:bg-amber-700 text-white text-base sm:text-lg font-semibold rounded-full transition-colors duration-200 shadow-lg hover:shadow-xl cursor-pointer"
+                >
+                  {ctaText}
+                </button>
+              ) : (
+                <Link
+                  to={ctaLink}
+                  className="inline-flex items-center px-8 py-3.5 sm:px-10 sm:py-4 bg-amber-600 hover:bg-amber-700 text-white text-base sm:text-lg font-semibold rounded-full transition-colors duration-200 shadow-lg hover:shadow-xl"
+                >
+                  {ctaText}
+                </Link>
+              )}
             </motion.div>
           )}
         </motion.div>

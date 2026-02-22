@@ -111,10 +111,10 @@ export default function Footer() {
                 <Phone className="w-5 h-5 text-amber-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <a
-                    href="tel:+919999999999"
+                    href="tel:+917983084510"
                     className="text-cream/70 hover:text-amber-400 text-sm transition-colors duration-200"
                   >
-                    +91 99999 99999
+                    +91 79830 84510
                   </a>
                 </div>
               </li>
@@ -122,10 +122,10 @@ export default function Footer() {
                 <Mail className="w-5 h-5 text-amber-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <a
-                    href="mailto:info@tigertrailsafari.com"
+                    href="mailto:isharshitlug@gmail.com"
                     className="text-cream/70 hover:text-amber-400 text-sm transition-colors duration-200"
                   >
-                    info@tigertrailsafari.com
+                    isharshitlug@gmail.com
                   </a>
                 </div>
               </li>
